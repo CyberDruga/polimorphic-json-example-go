@@ -1,0 +1,16 @@
+{
+	"events": [
+		{
+			"type": "message",
+			"text": "this is some text"
+		},
+		{
+			"type": "joined",
+			"user": "cyberdruga"
+		},
+		{
+			"type": "joined",
+			"user": "someRandomGuy"
+		}
+	]
+}
